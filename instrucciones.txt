@@ -1,0 +1,2 @@
+para instalar se requiere gpg4win-4.4.1.exe (para descifrar)que se encuentra en esta pagina 
+https://gpg4win.org/download.html después de descargarla y instalarla hacer doble clic deivid jara_0x1D9A29AF_public después ir descifrando cada archivo después hacer doble clic en el installer que esta en Output seguir las instrucciones del installer
